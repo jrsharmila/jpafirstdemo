@@ -22,7 +22,7 @@ class JpatrialApplicationTests {
 		 Student newStudent = new Student();
 		 newStudent.setId(100l);
 		 newStudent.setName("Sharmila");
-		 newStudent.setEmail("jrsharmila@gmail.com");
+		 newStudent.setTestscore("100");
 		 studentRepository.save(newStudent);
 		 
 		 Student savedStudent = (Student)studentRepository.findById(100l).get();
